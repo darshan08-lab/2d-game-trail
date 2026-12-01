@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="seaGrad" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b2545"/>
+      <stop offset="100%" stop-color="#1d6fa5"/>
+    </linearGradient>
+  </defs>
+  <circle cx="64" cy="64" r="60" fill="url(#seaGrad)" stroke="#ffb703" stroke-width="4"/>
+  <path d="M22 78 C36 70, 50 86, 64 78 C78 70, 92 86, 106 78" stroke="#4cc9f0" stroke-width="5" stroke-linecap="round"/>
+  <path d="M18 90 C34 82, 50 98, 64 90 C78 82, 94 98, 110 90" stroke="#90e0ef" stroke-width="4" stroke-linecap="round"/>
+  <path d="M26 66 L102 66 L90 80 L38 80 Z" fill="#e63946" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="38" y="50" width="22" height="16" rx="2" fill="#ff7b00" stroke="#ffffff" stroke-width="2"/>
+  <rect x="62" y="50" width="22" height="16" rx="2" fill="#2ec4b6" stroke="#ffffff" stroke-width="2"/>
+  <rect x="49" y="34" width="24" height="16" rx="2" fill="#ffb703" stroke="#ffffff" stroke-width="2"/>
+  <rect x="86" y="42" width="12" height="24" rx="2" fill="#f8f9fa" stroke="#0b2545" stroke-width="2"/>
+  <rect x="89" y="46" width="6" height="5" fill="#4cc9f0"/>
+</svg>
